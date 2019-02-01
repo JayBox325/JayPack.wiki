@@ -8,5 +8,9 @@ These are some of the key plugins for every project.
 * [Cookie Consent Banner](https://github.com/a-digital/cookie-consent-banner) - Quickly set up a cookie consent banner
 * [Embedded Assets](https://github.com/benjamminf/craft-embedded-assets) - Quickly add YouTube and Vimeo videos
 * [Redactor](https://github.com/craftcms/redactor) - The best WYSIWYG editor
+* [Redactor Custom Styles](https://github.com/carlcs/craft-redactorcustomstyles) - Better styling for the Redactor options
+* [Typed Link Field](https://github.com/sebastian-lenz/craft-linkfield) - Button field with button text, new tab etc
+
+
 
 More to come...
