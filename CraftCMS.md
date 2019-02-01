@@ -2,11 +2,11 @@
 
 These are some of the key plugins for every project.
 
-* *[CP Field Inspect](https://github.com/mmikkel/CpFieldInspect-Craft)* - Allows you to edit fields from section field layout view
-* *[Contact Form](https://github.com/craftcms/contact-form)* - P&T's official contact form plugin
-* *[Contact Form Extensions](https://github.com/Rias500/craft-contact-form-extensions)* - Extension for logging Contact Form responses into the Database but also adding a Recaptcha
-* *[Cookie Consent Banner](https://github.com/a-digital/cookie-consent-banner)* - Quickly set up a cookie consent banner
-* *[Embedded Assets](https://github.com/benjamminf/craft-embedded-assets)* - Quickly add YouTube and Vimeo videos
-* *[Redactor](https://github.com/craftcms/redactor)* - The best WYSIWYG editor
+* [CP Field Inspect](https://github.com/mmikkel/CpFieldInspect-Craft) - Allows you to edit fields from section field layout view
+* [Contact Form](https://github.com/craftcms/contact-form) - P&T's official contact form plugin
+* [Contact Form Extensions](https://github.com/Rias500/craft-contact-form-extensions) - Extension for logging Contact Form responses into the Database but also adding a Recaptcha
+* [Cookie Consent Banner](https://github.com/a-digital/cookie-consent-banner) - Quickly set up a cookie consent banner
+* [Embedded Assets](https://github.com/benjamminf/craft-embedded-assets) - Quickly add YouTube and Vimeo videos
+* [Redactor](https://github.com/craftcms/redactor) - The best WYSIWYG editor
 
 More to come...
