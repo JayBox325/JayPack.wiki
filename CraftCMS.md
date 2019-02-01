@@ -12,7 +12,7 @@ These are some of the key plugins for every project.
 * [Typed Link Field](https://github.com/sebastian-lenz/craft-linkfield) - Button field with button text, new tab etc
 * [Asset Rev](https://github.com/clubstudioltd/craft-asset-rev) - Cache busting for CSS & JS
 * [Imager](https://github.com/aelvan/Imager-Craft) - Better image transforms
-
+* [Entry Instructions](https://github.com/sjelfull/craft-entry-instructions) - Instructions for content writers on how to populate a page
 
 
 More to come...
