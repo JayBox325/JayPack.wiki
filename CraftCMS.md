@@ -10,6 +10,8 @@ These are some of the key plugins for every project.
 * [Redactor](https://github.com/craftcms/redactor) - The best WYSIWYG editor
 * [Redactor Custom Styles](https://github.com/carlcs/craft-redactorcustomstyles) - Better styling for the Redactor options
 * [Typed Link Field](https://github.com/sebastian-lenz/craft-linkfield) - Button field with button text, new tab etc
+* [Asset Rev](https://github.com/clubstudioltd/craft-asset-rev) - Cache busting for CSS & JS
+* [Imager](https://github.com/aelvan/Imager-Craft) - Better image transforms
 
 
 
