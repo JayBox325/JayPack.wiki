@@ -42,17 +42,3 @@ However, If it's set to `craft`. We no longer use BrowserSync (TODO: Setup Craft
 ### Static or Craft BrowserSync config
 
 At the moment, BrowserSync isn't being used for CraftCMS projects, however, that will hopefully change soon. Setup the `port` variable and `siteUrl` variables in `project.config` for BrowserSync to know where you're working.
-
-## Step 4: CraftCMS Config
-
-### Fetch pre-defined plugins
-
-If you are running a CraftCMS project, once you have Craft installed and initialised you need to copy the `composer.json` from wherever I have saved it (This bit is TODO).
-
-### Update .env
-
-Add the following line to your .env file for environment-based site urls.
-```
-# Site URL setting
-SITE_URL="http://local.jaypack.com"
-```
