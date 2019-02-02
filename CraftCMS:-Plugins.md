@@ -13,6 +13,3 @@ These are some of the key plugins for every project.
 * [Asset Rev](https://github.com/clubstudioltd/craft-asset-rev) - Cache busting for CSS & JS
 * [Imager](https://github.com/aelvan/Imager-Craft) - Better image transforms
 * [Entry Instructions](https://github.com/sjelfull/craft-entry-instructions) - Instructions for content writers on how to populate a page
-
-
-More to come...
