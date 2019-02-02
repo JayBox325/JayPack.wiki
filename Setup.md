@@ -39,6 +39,10 @@ If the project is set to `static` then Gulp will generate HTML files in the `/bu
 
 However, If it's set to `craft`. We no longer use BrowserSync (TODO: Setup CraftCMS template change refresh), and our assets are now compiled into `/build/public/assets`.
 
+### Static or Craft BrowserSync config
+
+At the moment, BrowserSync isn't being used for CraftCMS projects, however, that will hopefully change soon. Setup the `port` variable and `siteUrl` variables in `project.config` for BrowserSync to know where you're working.
+
 ## Step 4: CraftCMS Config
 
 ### Fetch pre-defined plugins
