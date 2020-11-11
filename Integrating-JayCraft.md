@@ -11,6 +11,9 @@ composer create-project JayBox325/JayCraft .
 
 [Install Composer](https://getcomposer.org/download/), if you haven't got it already.
 
-
-
 > **⚠ Note that setting up the CraftCMS project with Composer will fail if the `./build` directory is not empty.**
+
+### Configuring CraftCMS
+1. Populate the `/build/.env` file with your Localhost details (Security Key, local db password, local db name and your default site URL)
+2. Set up a local MAMP instance (or whatever you use to run local projects) and database that matches the details from your `.env` file
+4. Import the initial Database located in `/_db` to your local environment db
