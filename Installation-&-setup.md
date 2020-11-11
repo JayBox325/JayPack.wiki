@@ -1,3 +1,6 @@
+### Node Version Manager
+To keep your projects self-contained, this project has an .nvmrc file in the root of the project. If you haven't used Node Version Manager before, install it here: https://github.com/nvm-sh/nvm. To use a configured Node version, run `nvm use` after downloading JayPack, but before installing your npm packages below.
+
 ### Installation
 To install JayPack's dependencies, run `npm i` from your root directory. This will download and install everything it needs inside a `node_modules` directory.
 
