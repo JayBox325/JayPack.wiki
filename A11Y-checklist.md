@@ -1,3 +1,0 @@
-- [ ] This is a task
-- [x] This is a task
-- [ ] This is a task
