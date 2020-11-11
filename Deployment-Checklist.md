@@ -79,7 +79,7 @@
 
 ## Post-launch optimisation
 - [ ] [Webmaster Tools](https://search.google.com/search-console/about)
-- [ ] Confirm Google Analytics is tracking Production *only*
+- [ ] Confirm Google Analytics is tracking Production **only**
 - [ ] Confirm packaged project is deployed
 - [ ] www redirects to non-www
 
