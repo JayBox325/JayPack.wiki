@@ -4,7 +4,6 @@
 - [ ] Confirm longform body text is left-aligned 
 
 ### Global
-- [ ] [Validate HTML](https://validator.w3.org/)
 - [ ] Add `lang` attribute on the `<html>` element
 - [ ] Appropriate `<title>` tags per page
 - [ ] Confirm that viewport zoom is not disabled
@@ -73,6 +72,7 @@
 - [ ] 500 page is setup
 
 ## Pre-launch optimisation
+- [ ] [Validate HTML](https://validator.w3.org/)
 - [ ] [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/)
 - [ ] Test Twitter meta tags with the [Twitter Validator](https://cards-dev.twitter.com/validator)
 - [ ] Test Facebook meta tags with the [Facebook Debugger](https://developers.facebook.com/tools/debug/)
