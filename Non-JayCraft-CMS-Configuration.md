@@ -1,4 +1,7 @@
-If you combining JayPack with a CMS, there are some extra bits of config you need to setup
+If you combining JayPack with a CMS, there are some extra bits of config you need to setup.
+
+### Initial project config
+If you are not using JayCraft, you will need to set what file extension your front end templates are using. By default, `cmsTemplateExt` is set to `twig` for CraftCMS. But you will need to update this to whatever your project is using. e.g. `php` for WordPress.
 
 ### SVG symbols dist
 JayPack takes your SVGs from `./src/assets/svg` and creates an SVG Symbols file. This is configured to work with a static Nunjucks or JayCraft site out the box, so once you have set up your `distRoot` in the `./project-config` file, you will need to confirm that your SVG Symbols are being generated in a useful location.
