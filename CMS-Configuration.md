@@ -5,7 +5,7 @@ JayPack takes your SVGs from `./src/assets/svg` and creates an SVG Symbols file.
 
 By default they are generated as follows:
 - CraftCMS -> `./build/templates/_includes/svg-symbols.twig`
-- Nunjucks - > `./_src/html/_includes/svg-symbols.njk`
+- Nunjucks -> `./_src/html/_includes/svg-symbols.njk`
 
 This file is then includes in the appropriate `_base` file. Confirm this is being output to fit your project structure in `./_gulp/path.config.js` on line ~64.
 
