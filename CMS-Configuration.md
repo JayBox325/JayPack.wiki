@@ -8,3 +8,6 @@ By default they are generated as follows:
 - Nunjucks - > `./_src/html/_includes/svg-symbols.njk`
 
 This file is then includes in the appropriate `_base` file. Confirm this is being output to fit your project structure in `./_gulp/path.config.js` on line ~64.
+
+### TailwindCSS purge
+As TailwindCSS generates a shed-load of CSS classes, you need to strip those right back when we put your site live. On line ~15 in `./_gulp/tailwind.config.js`, we are setting up TailwindCSS' Purge feature to check all of your .html and .twig templates, but obviously, if you're not using .twig or .html files, you will need to add your file extension to this. E.g. for .php files if you are building in WordPress.
